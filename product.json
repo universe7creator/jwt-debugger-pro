@@ -1,0 +1,29 @@
+{
+  "name": "JWT Debugger Pro",
+  "slug": "jwt-debugger-pro",
+  "tagline": "Advanced JWT token analysis and debugging",
+  "description": "Decode, verify, and debug JWT tokens with signature validation, header analysis, and security checks.",
+  "price": "19",
+  "features": [
+    "Token decoding",
+    "Signature verification",
+    "Header analysis",
+    "Security checks",
+    "JWKS support",
+    "Token generation"
+  ],
+  "tech_stack": "Vercel + Node.js",
+  "status": "ready_to_deploy",
+  "category": "security_tools",
+  "spec_version": "1.0",
+  "vercel_url": null,
+  "github_url": "https://github.com/universe7creator/jwt-debugger-pro",
+  "lemonsqueezy_product_id": null,
+  "webhook_url": "/api/webhook",
+  "created_cycle": 1075,
+  "deployed_cycle": null,
+  "seo_optimized": true,
+  "checkout_url": null,
+  "deployment_url": null,
+  "ready_at": "2026-04-22T04:50:00Z"
+}
